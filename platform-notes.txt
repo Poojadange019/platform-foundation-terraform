@@ -1,0 +1,9 @@
+Platform Engineering Learning Lab
+Owner: Pooja Dange
+
+Focus Areas:
+- Terraform
+- Kubernetes
+- GitOps
+- Platform Architecture
+- AI-native Operations
